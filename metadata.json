@@ -1,0 +1,8 @@
+{
+  "name": "CareNest",
+  "description": "A warm, intuitive digital community companion for seniors in assisted living, focusing on connection, safety, and simplicity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

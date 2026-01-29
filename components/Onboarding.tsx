@@ -10,7 +10,7 @@ const Onboarding: React.FC<OnboardingProps> = ({ onSelectRole }) => {
   return (
     <div className="flex flex-col h-screen max-w-md mx-auto bg-[#FDFCF8] px-8 pt-20 pb-12 animate-in fade-in duration-700">
       <div className="text-center mb-16">
-        <img src="officia CareNest Logo.png" alt="" className="mx-auto mb-6"/>
+        <img src="CareNest-Logo.png" alt="CareNest Logo" className="mx-auto mb-6 h-20"/>
         <p className="text-xl text-gray-500">Welcome to your private community. Who is signing in today?</p>
       </div>
 

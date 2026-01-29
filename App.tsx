@@ -77,7 +77,7 @@ const App: React.FC = () => {
     [UserRole.STAFF]: "Clinical Staff Only"
   };
 
-  const logoUrl = "https://images.squarespace-cdn.com/content/v1/5f8073860533b664d603a1f1/1603993356611-I2U2XN6P9N6Y6Y6Y6Y6Y/CareNest+Logo.png";
+  const logoUrl = "CareNest-Logo.png";
 
   return (
     <div className="flex flex-col h-screen max-w-md mx-auto bg-[#FDFCF8] overflow-hidden shadow-2xl relative border-x border-gray-100">
